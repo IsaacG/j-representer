@@ -1,4 +1,4 @@
-FROM debian:stable-slim
+FROM debian:trixie-slim@sha256:109e2c65005bf160609e4ba6acf7783752f8502ad218e298253428690b9eaa4b
 RUN apt-get update && apt-get install -y wget
 RUN wget https://www.jsoftware.com/download/j901/install/j901_linux64.tar.gz && \
       tar -xvf j901_linux64.tar.gz && \
